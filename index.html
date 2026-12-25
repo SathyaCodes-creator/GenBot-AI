@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenBot AI | Your AI Companion</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="logo">✦ GenBot <span>AI</span></div>
+
+        <button class="new-chat" onclick="newChat()">＋ New Chat</button>
+
+        <div class="sidebar-section">
+            <p>YOUR SPACE</p>
+            <button onclick="newChat()">💬 New Conversation</button>
+            <button onclick="showHistory()">🕘 Chat History</button>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="profile">🤖 <span>GenBot Assistant</span></div>
+            <small>Version 2.0</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>GenBot AI <span class="online-dot"></span></h2>
+                <small>Your intelligent AI companion</small>
+            </div>
+
+            <select id="language">
+                <option value="en">English</option>
+                <option value="ta">தமிழ்</option>
+                <option value="tanglish">Tanglish</option>
+            </select>
+        </header>
+
+        <section class="chat-area" id="chatArea">
+
+            <div class="welcome-screen" id="welcome">
+                <div class="ai-orb">✦</div>
+                <h1>Hey there! 👋</h1>
+                <h2>What can I help you with?</h2>
+                <p>Ask anything. Explore everything.</p>
+
+                <div class="suggestions">
+                    <button onclick="suggest('Explain Artificial Intelligence')">
+                        🧠 Explain AI
+                    </button>
+                    <button onclick="suggest('Write a Python program')">
+                        💻 Coding help
+                    </button>
+                    <button onclick="suggest('Tell me an interesting fact')">
+                        ✨ Interesting facts
+                    </button>
+                </div>
+            </div>
+
+            <div id="messages"></div>
+
+        </section>
+
+        <footer class="input-section">
+
+            <div class="voice-status" id="voiceStatus">
+                Ready to listen
+            </div>
+
+            <div class="input-box">
+
+                <button class="icon-btn" id="micBtn"
+                    onclick="toggleVoice()" title="Voice input">
+                    🎙️
+                </button>
+
+                <textarea id="userInput"
+                    placeholder="Message GenBot AI..."
+                    rows="1"></textarea>
+
+                <select id="voiceGender" title="Voice">
+                    <option value="female">♀ Female</option>
+                    <option value="male">♂ Male</option>
+                </select>
+
+                <button class="send-btn" onclick="sendMessage()">
+                    ➤
+                </button>
+
+            </div>
+
+            <p class="footer-note">
+                GenBot AI can make mistakes. Verify important information.
+            </p>
+
+        </footer>
+
+    </main>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
