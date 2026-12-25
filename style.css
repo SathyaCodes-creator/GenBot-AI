@@ -1,0 +1,143 @@
+
+/* =================================
+   GENBOT AI V2 - PREMIUM DARK THEME
+================================= */
+
+:root {
+    --bg-main: #090711;
+    --bg-card: #151122;
+    --purple: #9b5cff;
+    --pink: #ec4899;
+    --blue: #6366f1;
+    --text-main: #ffffff;
+    --text-muted: #aaa4bd;
+}
+
+/* Main Background */
+body {
+    background: var(--bg-main) !important;
+    color: var(--text-main) !important;
+    font-family: 'Inter', sans-serif !important;
+}
+
+.gradio-container {
+    background:
+        radial-gradient(circle at 10% 10%, #32165b55, transparent 35%),
+        radial-gradient(circle at 90% 80%, #60144344, transparent 35%),
+        var(--bg-main) !important;
+    max-width: 100% !important;
+}
+
+/* Header */
+h1 {
+    color: #ffffff !important;
+    font-size: 38px !important;
+    font-weight: 800 !important;
+    text-align: center !important;
+    background: linear-gradient(
+        90deg,
+        #a855f7,
+        #ec4899,
+        #818cf8
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Description */
+.gradio-container p {
+    color: var(--text-muted);
+}
+
+/* Chat Area */
+.chatbot {
+    background: rgba(21, 17, 34, 0.85) !important;
+    border: 1px solid #7542a755 !important;
+    border-radius: 22px !important;
+    box-shadow: 0 0 35px #8b5cf622;
+}
+
+/* Chat Messages */
+.message {
+    border-radius: 18px !important;
+    padding: 15px !important;
+    animation: fadeIn 0.35s ease;
+}
+
+/* Input Area */
+textarea {
+    background: #171326 !important;
+    color: white !important;
+    border: 1px solid #7542a7 !important;
+    border-radius: 16px !important;
+    padding: 15px !important;
+}
+
+textarea:focus {
+    border-color: var(--pink) !important;
+    box-shadow: 0 0 15px #ec489955 !important;
+}
+
+/* Buttons */
+button {
+    border-radius: 14px !important;
+    transition: all 0.25s ease !important;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 18px #a855f766;
+}
+
+/* Send Button */
+button.primary {
+    background: linear-gradient(
+        135deg,
+        #9333ea,
+        #ec4899
+    ) !important;
+    color: white !important;
+    border: none !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0b0912;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(#9333ea, #ec4899);
+    border-radius: 10px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 27px !important;
+    }
+
+    .chatbot {
+        border-radius: 14px !important;
+    }
+
+    .gradio-container {
+        padding: 10px !important;
+    }
+}
