@@ -30,7 +30,6 @@ body {
   width: 100%;
 }
 
-/* Sidebar */
 .sidebar {
   width: 260px;
   background: var(--bg-sidebar);
@@ -105,7 +104,6 @@ body {
   margin-top: 2px;
 }
 
-/* Main Panel */
 .main-panel {
   flex: 1;
   display: flex;
@@ -142,7 +140,6 @@ body {
   color: var(--text-muted);
 }
 
-/* Chat Area */
 .chat-messages {
   flex: 1;
   overflow-y: auto;
@@ -155,7 +152,6 @@ body {
   margin: 0 auto;
 }
 
-/* Centered Greeting */
 .welcome-state {
   margin: auto 0;
   text-align: center;
@@ -216,7 +212,6 @@ body {
   border-color: var(--accent);
 }
 
-/* Messages */
 .message {
   display: flex;
   flex-direction: column;
@@ -245,13 +240,9 @@ body {
   margin: 8px 0 8px 20px;
 }
 
-.message-actions {
-  display: inline-flex;
-  gap: 8px;
-  margin-top: 10px;
-}
-
-.action-btn {
+.speak-btn {
+  margin-top: 8px;
+  align-self: flex-start;
   padding: 4px 10px;
   border-radius: 999px;
   border: 1px solid var(--border);
@@ -261,12 +252,11 @@ body {
   cursor: pointer;
 }
 
-.action-btn:hover {
+.speak-btn:hover {
   color: var(--text-main);
   border-color: var(--accent);
 }
 
-/* Bottom Composer */
 .composer-wrapper {
   width: 100%;
   max-width: 740px;
@@ -331,6 +321,11 @@ body {
   background: var(--bg-main);
   color: var(--text-main);
   border: 1px solid var(--border);
+}
+
+.icon-btn.recording {
+  border-color: #ff5c7c;
+  color: #ff5c7c;
 }
 
 .send-btn {
