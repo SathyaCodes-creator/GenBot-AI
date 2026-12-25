@@ -1,2 +1,3 @@
-gradio
+flask
 google-genai
+gunicorn
